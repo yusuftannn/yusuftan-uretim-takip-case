@@ -1,0 +1,20 @@
+# Environment
+**/.env
+
+# Python
+**/venv/
+**/__pycache__/
+
+# Database
+**/*.db
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Vite
+frontend/.vite/
+
+# OS
+.DS_Store
+Thumbs.db
